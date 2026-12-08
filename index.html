@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navodita Events Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎉 Navodita Events Hub</h1>
+        <p>Discover and register for amazing upcoming events</p>
+    </header>
+
+    <main class="events-container" id="events-grid">
+        </main>
+    <!-- Dashboard Section to View Registrations -->
+    <section class="dashboard-container">
+        <h2>📊 Admin Dashboard: Attendee Registrations</h2>
+        <table id="registrations-table">
+            <thead>
+                <tr>
+                    <th>Full Name</th>
+                    <th>Email Address</th>
+                    <th>Event Registered</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+                <!-- Registered users will appear here dynamically -->
+            </tbody>
+        </table>
+    </section>
+    
+    <div id="registration-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <h2>Event Registration</h2>
+            <p id="modal-event-title" style="font-weight: bold; color: #007bff;"></p>
+            
+            <form id="register-form">
+                <input type="hidden" id="event-id-input">
+                
+                <label for="username">Full Name:</label>
+                <input type="text" id="username" required placeholder="Enter your full name">
+
+                <label for="useremail">Email Address:</label>
+                <input type="email" id="useremail" required placeholder="name@example.com">
+
+                <button type="submit" class="submit-btn">Confirm Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
